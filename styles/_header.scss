@@ -1,0 +1,11 @@
+header {
+  width: 100%;
+  padding: 23px 81px;
+  background-color: $white;
+  @include flex(row, space-between, center);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+
+  @media (max-width: 1280px) {
+    padding: 32px 16px;
+  }
+}

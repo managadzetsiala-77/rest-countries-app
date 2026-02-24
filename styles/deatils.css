@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-color: #fafafa;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+span, input, p, h3 {
+  color: #111517;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+h1 {
+  color: #111517;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+h2 {
+  color: #111517;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 26px;
+}
+
+h3 {
+  font-weight: 400;
+}
+
+input {
+  color: #838383;
+  font-weight: 400;
+}
+
+span {
+  font-weight: 300;
+}
+
+header {
+  width: 100%;
+  padding: 23px 81px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+@media (max-width: 1280px) {
+  header {
+    padding: 32px 16px;
+  }
+}
+
+main {
+  padding: 80px;
+}
+@media (max-width: 1280px) {
+  main {
+    padding: 40px 28px;
+  }
+}
+main button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 39px 10px 32px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 0 7px 0 rgba(0, 0, 0, 0.29);
+  border: none;
+}
+main section {
+  width: 100%;
+  min-height: 100px;
+  margin-top: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 1280px) {
+  main section {
+    flex-direction: column;
+    align-items: start;
+    gap: 81px;
+  }
+}
+main section img {
+  width: 560px;
+  height: 401px;
+  border-radius: 8px;
+}
+@media (max-width: 1280px) {
+  main section img {
+    max-width: 100%;
+  }
+}
+main section .details {
+  width: 574px;
+}
+@media (max-width: 1280px) {
+  main section .details {
+    width: 100%;
+  }
+}
+main section .details .details-info {
+  display: flex;
+  gap: 117px;
+  margin-top: 23px;
+  margin-bottom: 70px;
+}
+@media (max-width: 1280px) {
+  main section .details .details-info {
+    max-width: 100%;
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+main section .details .details-info p {
+  line-height: 32px;
+  font-size: 16px;
+}
+main section .details .border-countries {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+}
+main section .details .border-countries div {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+main section .details .border-countries div span {
+  border-radius: 2px;
+  border: 0 solid #979797;
+  background: #fff;
+  box-shadow: 0 0 4px 1px rgba(0, 0, 0, 0.1);
+  padding: 5px 27px;
+}/*# sourceMappingURL=deatils.css.map */
