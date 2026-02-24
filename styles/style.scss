@@ -6,6 +6,19 @@
 main {
   padding: 48px 80px;
 
+  .filtering {
+    margin-bottom: 48px;
+
+    #search {
+      width: 480px;
+      padding: 19px 32px;
+      border: none;
+      box-shadow: 0 2px 9px 0 rgba(0, 0, 0, 0.05);
+      outline: none;
+      border-radius: 5px;
+    }
+  }
+
   .countries {
     width: 100%;
 

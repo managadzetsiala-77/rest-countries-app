@@ -52,3 +52,61 @@ span {
   @extend %p;
   font-weight: 300;
 }
+
+.dark {
+  background-color: $dark-body;
+
+  header {
+    background-color: $dark-card;
+    h1 {
+      color: $white;
+    }
+  }
+
+  main {
+    .filtering {
+      #search {
+        background-color: $dark-card;
+      }
+      ::placeholder {
+        color: $white;
+      }
+    }
+
+    .countries {
+      .country {
+        background-color: $dark-card;
+        .card-info {
+          h2,
+          p,
+          span {
+            color: $white;
+          }
+        }
+      }
+    }
+
+    button {
+      background-color: $dark-card;
+      color: $white;
+    }
+
+    .details {
+      h2,
+      p,
+      span {
+        color: $white;
+      }
+
+      .border-countries {
+        span {
+          background-color: $dark-card;
+        }
+      }
+    }
+  }
+}
+
+.hidden {
+  display: none;
+}

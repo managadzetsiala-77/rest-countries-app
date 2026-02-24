@@ -11,13 +11,16 @@
   <body>
     <header>
       <h1>Where in the world?</h1>
-      <img src="./design/dark-moon.svg" alt="logo" id="theme-toggle" />
+      <div id="theme-toggle">
+        <img src="./design/dark-moon.svg" alt="logo" />
+        <img class="hidden" src="./design/white-moon.svg" alt="logo" />
+      </div>
     </header>
 
     <main>
       <section class="filtering">
         <form>
-          <input type="text" placeholder="Search for a country..." />
+          <input id="search" type="text" placeholder="Search for a country..." />
         </form>
       </section>
       <section class="countries"></section>
