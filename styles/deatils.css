@@ -54,6 +54,10 @@ span {
 .dark header h1 {
   color: #fff;
 }
+.dark main .filtering #searchcontinent {
+  background-color: #2b3844;
+  color: #fff;
+}
 .dark main .filtering #search {
   background-color: #2b3844;
 }

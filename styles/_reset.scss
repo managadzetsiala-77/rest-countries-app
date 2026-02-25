@@ -65,6 +65,10 @@ span {
 
   main {
     .filtering {
+      #searchcontinent {
+        background-color: $dark-card;
+        color: $white;
+      }
       #search {
         background-color: $dark-card;
       }

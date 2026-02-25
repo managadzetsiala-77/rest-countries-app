@@ -4,7 +4,7 @@ const detailsUrl =
 async function getCountries() {
   try {
     const res = await fetch(
-      "https://restcountries.com/v3.1/all?fields=name,flags,region,population,capital,subregion,cca3",
+      "https://restcountries.com/v3.1/all?fields=name,flags,region,population,capital,subregion,cca3"
     );
 
     if (!res.ok) {
@@ -73,7 +73,7 @@ function countriesToDisplay(data) {
 
   document.querySelector(".countries").innerHTML = finalString;
 }
-
+//თემის კოდი
 const themeToggle = document.querySelector("#theme-toggle");
 
 themeToggle.addEventListener("click", () => {
@@ -83,16 +83,49 @@ themeToggle.addEventListener("click", () => {
 
   if (document.body.classList.contains("dark")) {
     localStorage.setItem("isDark", true);
+    themeToggle.firstElementChild.classList.add("hidden");
+    themeToggle.lastElementChild.classList.remove("hidden");
   } else {
     localStorage.setItem("isDark", false);
+    themeToggle.firstElementChild.classList.remove("hidden");
+    themeToggle.lastElementChild.classList.add("hidden");
   }
 });
 
 let isdarktheme = localStorage.getItem("isDark");
-console.log(isdarktheme);
+// console.log(isdarktheme);
 
 if (isdarktheme === "true") {
   document.body.classList.add("dark");
-} else {
+  themeToggle.firstElementChild.classList.add("hidden");
+  themeToggle.lastElementChild.classList.remove("hidden");
+} else if (isdarktheme === "flase") {
   document.body.classList.remove("dark");
+  themeToggle.firstElementChild.classList.remove("hidden");
+  themeToggle.lastElementChild.classList.add("hidden");
 }
+//filter by region logic
+
+// Select the <select> element
+let select = document.querySelector("#searchcontinent");
+
+// Listen for changes
+select.addEventListener("change", function () {
+  console.log(this.value); // logs the selected option's value
+
+  filteredCountries = countries.filter((countries) => {
+    if (this.value === "all") {
+      return countries;
+    }
+
+    return countries.region.toLowerCase() === this.value;
+  });
+
+  countriesToDisplay(filteredCountries);
+});
+
+// window.addEventListener("pageshow", (event) => {
+//   if (event.persisted) {
+//     applyTheme();
+//   }
+// });

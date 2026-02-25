@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -20,7 +20,21 @@
     <main>
       <section class="filtering">
         <form>
-          <input id="search" type="text" placeholder="Search for a country..." />
+          <input
+            id="search"
+            type="text"
+            placeholder="Search for a country..."
+          />
+        </form>
+        <form>
+          <select id="searchcontinent">
+            <option value="all">All regions</option>
+            <option value="africa">Africa</option>
+            <option value="americas">America</option>
+            <option value="asia">Asia</option>
+            <option value="europe">Europe</option>
+            <option value="oceania">Oceania</option>
+          </select>
         </form>
       </section>
       <section class="countries"></section>

@@ -54,6 +54,10 @@ span {
 .dark header h1 {
   color: #fff;
 }
+.dark main .filtering #searchcontinent {
+  background-color: #2b3844;
+  color: #fff;
+}
 .dark main .filtering #search {
   background-color: #2b3844;
 }
@@ -109,6 +113,33 @@ main {
 }
 main .filtering {
   margin-bottom: 48px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+main .filtering #searchcontinent {
+  padding: 18px 24px;
+  padding-right: 50px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: #fff;
+  box-shadow: 0 2px 9px 0 rgba(0, 0, 0, 0.05);
+  width: 200px;
+  height: 56px;
+  color: #111517;
+  font-family: "Nunito Sans";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23111517' height='10' viewBox='0 0 20 20' width='10' xmlns='http://www.w3.org/2000/svg'><path d='M5 7l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 25px center;
+  background-size: 12px;
 }
 main .filtering #search {
   width: 480px;
